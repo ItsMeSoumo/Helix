@@ -43,7 +43,7 @@ export const useVapi = () => {
         })
 
         vapiInstance.on("message", (message) => {
-            if (message.type === "transcript" && message.tracsriptType === "final"){
+            if (message.type === "transcript" && message.transcriptType === "final"){
              setTranscript((prev) => [
                 ...prev,
                 {
